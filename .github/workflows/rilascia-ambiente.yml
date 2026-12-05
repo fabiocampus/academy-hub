@@ -91,7 +91,7 @@ jobs:
           path: build/app
           run-id: ${{ inputs.run_id }}
           github-token: ${{ github.token }}
-      - uses: databricks/setup-cli@2da6132749245fbffb3c10d57cec219de3669967  # v1.26.0
+      - uses: databricks/setup-cli@fd84cdb63e22900ca8c4d6055792f7ead9d6e5fb  # v1.29.0
         with:
           version: 1.26.0
       - name: Versione dell'artifact
